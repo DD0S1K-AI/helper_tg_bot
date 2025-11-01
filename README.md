@@ -142,9 +142,9 @@ python bot.py
 
 ## 📫 Контакты
 
-- Telegram: @your_telegram
-- Email: your.email@example.com
-- GitHub: [your-github-profile](https://github.com/your-username)
+- Telegram: @BlackPYOfficial
+- Email: vadimaye16121998@gmail.com
+- GitHub: [DD0S1K-AI](https://github.com/DD0S1K-AI)
 
 ## 📄 Лицензия
 
